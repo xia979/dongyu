@@ -1,0 +1,91 @@
+/**
+ * 文件职责：设计令牌（CSS 变量）——现代化 AI SaaS 风格。
+ * 浅蓝灰 + 白为主，蓝色 #2563EB 为交互强调色；12~16px 圆角；弱化阴影与边框。
+ */
+:root {
+  --brand: #2563eb;
+  --brand-strong: #1d4ed8;
+  --brand-gradient: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+  --brand-soft: #eff6ff;
+  --brand-line: #bfdbfe;
+  --brand-ink: #172554;
+
+  --text-1: #172554;
+  --text-2: #64748b;
+  --text-3: #94a3b8;
+
+  --line-1: #e2e8f0;
+  --line-2: #eef2f7;
+
+  --bg-page: #f5f7fc;
+  --card: #ffffff;
+  --stage: #f5f7fc;
+
+  --ok: #16a34a;
+  --ok-soft: #f0fdf4;
+  --ok-line: #bbf7d0;
+  --warn: #f59e0b;
+  --warn-soft: #fffbeb;
+  --warn-line: #fde68a;
+  --danger: #ef4444;
+  --danger-soft: #fef2f2;
+  --danger-line: #fecaca;
+
+  --info-soft: #f1f5f9;
+  --hl: #fef08a;
+
+  --shadow-1: 0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow-2: 0 2px 8px rgba(16, 24, 40, 0.06);
+  --shadow-3: 0 8px 24px rgba(16, 24, 40, 0.1);
+
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-lg: 16px;
+
+  --side-bg: #f8fafc;
+  --head-bg: rgba(255, 255, 255, 0.85);
+
+  --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei',
+    'Helvetica Neue', Arial, sans-serif;
+
+  --layout-header-height: 52px;
+  --layout-mobile-tab-height: 56px;
+  --layout-pc-nav-width: 240px;
+  --layout-pc-nav-collapsed: 64px;
+}
+
+[data-theme='dark'] {
+  --brand: #3b82f6;
+  --brand-strong: #2563eb;
+  --brand-gradient: linear-gradient(135deg, #2563eb 0%, #60a5fa 100%);
+  --brand-soft: #1e3a5f;
+  --brand-line: #334155;
+  --brand-ink: #e2e8f0;
+
+  --text-1: #e2e8f0;
+  --text-2: #94a3b8;
+  --text-3: #64748b;
+
+  --line-1: #334155;
+  --line-2: #1e293b;
+
+  --bg-page: #0f172a;
+  --card: #1e293b;
+  --stage: #0f172a;
+
+  --ok: #22c55e;
+  --ok-soft: #052e16;
+  --ok-line: #14532d;
+  --warn: #fbbf24;
+  --warn-soft: #2a1f05;
+  --warn-line: #713f12;
+  --danger: #f87171;
+  --danger-soft: #2a0f0f;
+  --danger-line: #7f1d1d;
+
+  --info-soft: #1e293b;
+  --hl: rgba(251, 191, 36, 0.25);
+
+  --side-bg: #0b1120;
+  --head-bg: rgba(15, 23, 42, 0.85);
+}
